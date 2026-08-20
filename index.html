@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURA Acoustics - หน้าแรก</title>
+<link rel="stylesheet" href="css/gridstyle.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <!-- ส่วนหัวของเว็บ -->
+    <div class="header">
+        <img src="images/header.jpg" alt="โลโก้ร้าน AURA">
+    </div>
+
+    <!-- เมนู -->
+    <div class="menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="product.html">Products</a>
+    </div>
+
+    <!-- เนื้อหาหลัก -->
+    <div class="content">
+
+        <div class="box">
+            <h2>ยินดีต้อนรับสู่ร้านของเรา</h2>
+            <p>เรามีสินค้าหลากหลายและราคาพิเศษสำหรับคุณ</p>
+            <img src="images/shop.jpg" alt="บรรยากาศภายในร้าน">
+            <p>ร้าน AURA Acoustics จำหน่ายหูฟังและลำโพงคุณภาพสูง
+               มีสินค้าให้ทดลองฟังจริงภายในร้าน พร้อมพนักงานคอยแนะนำ
+               สินค้าทุกชิ้นรับประกันศูนย์ไทย 1 ปี</p>
+        </div>
+
+        <div class="box">
+            <h2>ร้านอยู่จังหวัดปราจีนบุรี</h2>
+            <p>การเดินทางสะดวกเข้าได้สองทาง</p>
+            <img src="images/map.png" alt="แผนที่ร้าน">
+            <p>เส้นทางที่ 1 : จากวงเวียนศาลสมเด็จพระนเรศวร ใช้ทางหลวง 3077 ระยะทาง 6.3 กม. ใช้เวลาประมาณ 8 นาที<br>
+               เส้นทางที่ 2 : เข้าทางถนน 3649 ผ่านหน้าร้านขนมเปี๊ยะตากะยาย ระยะทาง 5.9 กม. ใช้เวลาประมาณ 10 นาที</p>
+            <p><b>เปิดทุกวัน</b> เวลา 10.00 - 19.00 น. โทร. 083-xxx-xxxx</p>
+        </div>
+
+    </div>
+
+    <!-- แถบด้านข้าง : ฟอร์มสมัครสมาชิก -->
+    <div class="sidebar">
+        <h3>สมัครสมาชิก</h3>
+
+        <form action="#" method="post">
+
+            <label for="fname">ชื่อ</label>
+            <input type="text" id="fname" name="fname" placeholder="ชื่อจริง">
+
+            <label for="lname">นามสกุล</label>
+            <input type="text" id="lname" name="lname" placeholder="นามสกุล">
+
+            <label for="email">อีเมล</label>
+            <input type="email" id="email" name="email" placeholder="example@domain.com">
+
+            <label for="pass">รหัสผ่าน</label>
+            <input type="password" id="pass" name="pass" placeholder="อย่างน้อย 8 ตัวอักษร">
+
+            <label for="pass2">ยืนยันรหัสผ่าน</label>
+            <input type="password" id="pass2" name="pass2" placeholder="ยืนยันรหัสผ่าน">
+
+            <label for="tel">เบอร์โทรศัพท์</label>
+            <input type="tel" id="tel" name="tel" placeholder="083-xxx-xxxx">
+
+            <label>เพศ</label>
+            <label class="choice"><input type="radio" name="sex" value="ชาย"> ชาย</label>
+            <label class="choice"><input type="radio" name="sex" value="หญิง"> หญิง</label>
+            <label class="choice"><input type="radio" name="sex" value="ไม่ระบุ" checked> ไม่ระบุ</label>
+
+            <label class="inline"><input type="checkbox" name="news" value="ข่าวสาร"> รับข่าวสาร</label>
+            <label class="inline"><input type="checkbox" name="promo" value="โปรโมชั่น"> โปรโมชั่น</label>
+            <label class="inline"><input type="checkbox" name="event" value="กิจกรรม"> กิจกรรม</label>
+
+            <label for="type">ประเภทสมาชิก</label>
+            <select id="type" name="type">
+                <option value="normal">ธรรมดา</option>
+                <option value="silver">ซิลเวอร์</option>
+                <option value="gold">โกลด์</option>
+            </select>
+
+            <label class="choice"><input type="checkbox" name="accept" value="yes"> ยอมรับข้อกำหนดและเงื่อนไข</label>
+
+            <input type="submit" class="submit" value="สมัครสมาชิก">
+
+            <span class="note">เราจะเก็บข้อมูลของคุณเป็นความลับ</span>
+        </form>
+    </div>
+
+    <!-- ส่วนท้าย -->
+    <div class="footer">
+        <img src="images/footer.jpg" alt="ท้ายเว็บ ลิขสิทธิ์และช่องทางชำระเงิน">
+    </div>
+
+</div>
+
+</body>
+</html>

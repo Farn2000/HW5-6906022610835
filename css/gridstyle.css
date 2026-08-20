@@ -1,0 +1,234 @@
+/* ===========================================================
+   gridstyle.css
+   งานครั้งที่ 5 : จัดหน้าเว็บด้วย CSS Grid
+   เว็บร้าน AURA Acoustics (ร้านขายหูฟัง)
+   =========================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, "Segoe UI", sans-serif;
+    font-size: 14px;
+    color: #1b2430;
+    background-color: #e8f4fc;
+}
+
+/* ---------- กล่องหลัก แบ่งหน้าเว็บด้วย grid 5 ส่วน ---------- */
+.wrapper {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "nav    nav"
+        "main   aside"
+        "footer footer";
+    grid-template-columns: 1fr 210px;
+    gap: 8px;
+    max-width: 900px;
+    margin: 10px auto;
+}
+
+/* ---------- ส่วนหัว (แบนเนอร์รูป) ---------- */
+.header {
+    grid-area: header;
+}
+
+.header img {
+    display: block;
+    width: 100%;
+}
+
+/* ---------- เมนูด้านบน ---------- */
+.menu {
+    grid-area: nav;
+    background-color: #7ec9f2;
+    padding: 10px 8px;
+}
+
+.menu a {
+    color: #0f2a44;
+    text-decoration: none;
+    padding: 4px 10px;
+    margin-right: 10px;
+}
+
+.menu a:hover {
+    background-color: #ffffff;
+}
+
+.menu a.active {
+    font-weight: bold;
+}
+
+/* ---------- เนื้อหาหลักฝั่งซ้าย ---------- */
+.content {
+    grid-area: main;
+}
+
+.box {
+    background-color: #7ec9f2;
+    border: 1px solid #55b0e0;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.box h2 {
+    font-size: 18px;
+    color: #0f2a44;
+    margin-bottom: 6px;
+}
+
+.box p {
+    font-size: 13px;
+    color: #123047;
+    margin-bottom: 10px;
+}
+
+.box img {
+    display: block;
+    max-width: 100%;
+    border: 2px solid #ffffff;
+}
+
+/* ตารางรายละเอียดสินค้า (หน้า product) */
+.detail {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.detail th,
+.detail td {
+    border: 1px solid #9dcbe6;
+    padding: 6px 8px;
+    text-align: left;
+}
+
+.detail th {
+    background-color: #d9eefb;
+    width: 35%;
+}
+
+.price {
+    color: #b3261e;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.buy {
+    background-color: #12276b;
+    color: #ffffff;
+    border: none;
+    padding: 7px 16px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.buy:hover {
+    background-color: #1e3ba5;
+}
+
+/* ---------- แถบด้านข้าง (ฟอร์มสมัครสมาชิก) ---------- */
+.sidebar {
+    grid-area: aside;
+    background-color: #ffffff;
+    border: 1px solid #cbd6e2;
+    padding: 10px;
+}
+
+.sidebar h3 {
+    font-size: 14px;
+    color: #0f2a44;
+    margin-bottom: 8px;
+}
+
+.sidebar label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.sidebar input[type="text"],
+.sidebar input[type="email"],
+.sidebar input[type="password"],
+.sidebar input[type="tel"],
+.sidebar select {
+    width: 100%;
+    padding: 5px;
+    margin-top: 3px;
+    border: 1px solid #c4cdd8;
+    font-size: 12px;
+    font-family: Tahoma, sans-serif;
+}
+
+.sidebar input:focus,
+.sidebar select:focus {
+    outline: 1px solid #3f8fd0;
+}
+
+/* บรรทัดของ radio และ checkbox ไม่ต้องตัวหนา */
+.choice {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    margin-top: 4px;
+}
+
+.inline {
+    display: inline;
+    font-size: 12px;
+    font-weight: normal;
+    margin-right: 6px;
+}
+
+.submit {
+    width: 100%;
+    background-color: #12276b;
+    color: #ffffff;
+    border: none;
+    padding: 8px;
+    margin-top: 12px;
+    font-family: Tahoma, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background-color: #1e3ba5;
+}
+
+.note {
+    display: block;
+    font-size: 11px;
+    color: #8a9bb0;
+    margin-top: 8px;
+}
+
+/* ---------- ส่วนท้าย ---------- */
+.footer {
+    grid-area: footer;
+}
+
+.footer img {
+    display: block;
+    width: 100%;
+}
+
+/* ---------- จอเล็ก ให้เรียงลงมาทีละส่วน ---------- */
+@media screen and (max-width: 760px) {
+    .wrapper {
+        grid-template-areas:
+            "header"
+            "nav"
+            "main"
+            "aside"
+            "footer";
+        grid-template-columns: 1fr;
+    }
+}
